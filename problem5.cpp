@@ -1,6 +1,7 @@
 // team 13
 // problem 5
-#include <iostream.h>
+#include <iostream>
+using namespace std;
 
 int main(){
 	float initial = 0;
